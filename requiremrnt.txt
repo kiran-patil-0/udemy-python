@@ -1,0 +1,3 @@
+ipykernal
+syntax vs semantics(syntax is set of rules where as semantics is about interpretation"what the code is suposed to do" )
+.ipynb is a jupiter notebook file where .py is ur common python file
